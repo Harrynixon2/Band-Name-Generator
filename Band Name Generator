@@ -1,0 +1,4 @@
+print("Welcome to the Band Name Generator!!.\n")
+city = input("Which city did you grow up in?\n")
+pet = input("What is your childhood pets name?\n")
+print("Your Perfect Band Name is, " + city + " " + pet)
